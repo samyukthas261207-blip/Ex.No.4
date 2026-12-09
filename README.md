@@ -2,7 +2,8 @@
 ## NAME:SAMYUKTHA.S
 
 ## REG.NO:21225040363
-DATE:09-12-2026
+
+## DATE:09-12-2026
 ## 1. AIM
 
 To implement and evaluate different prompt engineering techniques such as Zero-shot Prompting, Few-shot Prompting, Chain of Thought, Persona Pattern, Reverse Prompting, Graph Prompting, and Active Prompting using engineering case studies. To compare their outputs based on reasoning, correctness, and token usage.
